@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Páginas Web</title>
+    <style>
+        body {
+            font-size: 18px;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #0f2027, #000000);
+            color: #000000;
+            line-height: 1.6;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            width: 90%;
+            margin: 0 auto;
+            padding: 60px 30px;
+            background-color: #ffffffd9;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #111827;
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #eaf2f8;
+            padding: 15px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color:#000000;
+            color: #ffffff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #1f2937;
+        }
+
+    .botonera {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .botonera a {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .botonera a:hover {
+      background-color: #334155;
+    } 
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>¡Curso Diseño de páginas web!</h1>
+        <p>El curso está dirigido a la comunidad de la zona Cañuelas-Ezeiza, para que puedan acceder de forma gratuita y aprender a crear páginas web modernas, funcionales y de alto impacto, sin necesidad de conocimientos previos, utilizando las herramientas que ofrece el propio curso..</p>
+        <p>Aprenderás desde cero utilizando, el lenguaje fundamental con el que se estructura cualquier sitio web en Internet HTML:</p>
+        <p>La duracion total del curso es de 3 meses e incluye clases practicas, dinamicas y adaptadas a tu ritmo de aprendizaje.</p>
+        <p>Contamos con un área equipada con computadoras disponibles para que puedas desarrollar tus trabajos durante las clases, incluso si no tenés computadora en casa.</p>
+        <p>A continuación, te mostramos algunas de las habilidades que podrás dominar al finalizar el curso:</p> 
+
+        <div class="cards">
+            <div class="card">
+                <strong>Diseñar sitios web modernos y adaptables</strong><br>(para móviles y computadoras)
+                <img src="4.jpg" alt="Diseño Web adaptable">
+            </div>
+
+            <div class="card">
+                <strong>Crear sitios autoadministrables</strong><br>(para que actualices tu contenido fácilmente)
+                <img src="3.jpg" alt="Administración de Contenido">
+            </div>
+
+            <div class="card">
+                <strong>Desarrollar tiendas online</strong><br>(e-commerce para vender tus productos)
+                <img src="5.jpg" alt="Tienda Online">
+            </div>
+        </div>
+
+            <div class="botonera">
+            <a href="#">Pagina Principal</a>
+            <a href="#">Diseño Web</a>
+            <a href="#">Diseño Gráfico</a>
+            <a href="#">Electricidad</a>
+            <a href="#">Energía Renovable</a>
+            <a href="#">Carpintería</a>
+            <a href="#">Soldadura</a>
+            <a href="#">Autoelevadores</a>
+            <a href="#">Cocina</a>
+            <a href="#">Marketing Digital</a>
+            <a href="#">Peluquería</a>
+            <a href="#">Auxiliar</a>
+            <a href="#">Impresión 3D</a>
+            <a href="#">Contacto</a>
+    </div>
+
+        <p>¡No esperes más para dominar el diseño web!</p>
+        <a href="mailto:Centro de formacion profesional@gmail.com" class="cta-button">¡Inscríbete Ahora!</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Curso de Páginas Web. Todos los derechos reservados.</p>
+        <p>Ubicación: Máximo Paz, Cañuelas, Buenos Aires</p>
+    </footer>
+
+</body>
+</html>
